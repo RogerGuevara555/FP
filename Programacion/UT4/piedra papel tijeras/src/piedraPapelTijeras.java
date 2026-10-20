@@ -5,92 +5,119 @@ public class piedraPapelTijeras {
 
 
     public static void main (String[] args) {
-        int p1points = 0;
-        int p2points = 0;
-        int empates = 0;
-        int[] stats = {p1points, p2points, empates};
-
-        player1_vs_player2(stats);
+        //player1_vs_player2();
         //player1_vs_PC(stats);
+        PC_vs_PC();
     }
 
 
-    static void player1_vs_player2 (int[] stats) {
-        Scanner sc = new Scanner(System.in);
+    static void player1_vs_player2 () {
+        System.out.println("Jugadas por caracter\n(piedra: p, papel: a, tijeras: t, quit: q)");
+        int[] pointsArray = new int[] {0,0,0}; // {pts_player1, pts_player2, empates}
 
         while (true) {
-            System.out.print("Jugada de P1 > ");
-            String jugada1 = sc.nextLine();
-            System.out.print("Jugada de P2 > ");
-            String jugada2 = sc.nextLine();
 
-            if (jugada1 == "q" || jugada2 == "q") break;
+            char jugada1 = inputPlayer(1);
+            if (jugada1 == 'o') continue;
+            if (jugada1 == 'q') break;
 
-            comprobarGanador(jugada1,jugada2,stats);
-            printPoints(stats);
-        }
+            char jugada2 = inputPlayer(2);
+            if (jugada2 == 'o') continue;
+            if (jugada2 == 'q') break;
 
-        sc.close();
-        stats = resetPoints(stats);
-    }
+            pointsArray = comprobarGanador(jugada1, jugada2, pointsArray);
+            printPoints(pointsArray);
 
-
-    static void player1_vs_PC (int[] stats) {
-        Scanner sc = new Scanner(System.in);
-        Random rn = new Random();
-
-        while (true) {
-            System.out.print("Jugada de P1 > ");
-            String jugada1 = sc.nextLine();
-            String jugada2 = "";
-
-            int rng = rn.nextInt(2);
-            switch (rng) {
-                case 0 : jugada2 = "piedra"; break;
-                case 1 : jugada2 = "papel"; break;
-                case 2 : jugada2 = "tijeras"; break;
             }
-
-            if (jugada1 == "q") break;
-
-            comprobarGanador(jugada1,jugada2,stats);
-            printPoints(stats);
-        }
-
-        sc.close();
-        stats = resetPoints(stats);
+        printPoints(pointsArray);
     }
 
 
-    static void PC_vs_PC (int[] stats) {}
+    static void player1_vs_PC () {
+        System.out.println("Jugadas por caracter\n(piedra: p, papel: a, tijeras: t, quit: q)");
+        int[] pointsArray = new int[] {0,0,0}; // {pts_player1, pts_player2, empates}
+
+        while (true) {
+
+            char jugada1 = inputPlayer(1);
+            if (jugada1 == 'o') continue;
+            if (jugada1 == 'q') break;
+
+            char jugada2 = inputPC();
+
+            pointsArray = comprobarGanador(jugada1, jugada2, pointsArray);
+            printPoints(pointsArray);
+
+        }
+        printPoints(pointsArray);
+    }
 
 
-    static void comprobarGanador (String jugada1, String jugada2, int[] stats) {
-        if      (jugada1 == "piedra" && jugada2 == "tijeras")  {stats[0]++;}
-        else if (jugada1 == "piedra" && jugada2 == "papel")    {stats[1]++;}
+    static void PC_vs_PC () {
+        System.out.println("Jueguen, máquinas");
+        int[] pointsArray = new int[] {0,0,0}; // {pts_player1, pts_player2, empates}
 
-        else if (jugada1 == "papel" && jugada2 == "piedra")    {stats[0]++;}
-        else if (jugada1 == "papel" && jugada2 == "tijeras")   {stats[1]++;}
+        int i = 1;
+        while (i<=5) {
+            char jugada1 = inputPC();
+            char jugada2 = inputPC();
+            pointsArray = comprobarGanador(jugada1, jugada2, pointsArray);
+            i++;
+        }
+        printPoints(pointsArray);
+    }
 
-        else if (jugada1 == "tijeras" && jugada2 == "papel")   {stats[0]++;}
-        else if (jugada1 == "tijeras" && jugada2 == "piedra")  {stats[1]++;}
 
+    static int[] comprobarGanador (char jugada1, char jugada2, int[] oldPts) {
+        int[] pts = oldPts.clone();
+        char[] secuenciaDeDerrota = {'p','a','t','p'}; // Ley: Los primeros tres caracteres pierden siempre contra el próximo :D
+        boolean j1Lose = false;
 
-        else if (jugada1 == "piedra" && jugada2 == "piedra")   {stats[2]++;}
-        else if (jugada1 == "papel" && jugada2 == "papel")     {stats[2]++;}
-        else if (jugada1 == "tijeras" && jugada2 == "tijeras") {stats[2]++;}
+        for (int i=1; i<secuenciaDeDerrota.length; i++) {
+            if (jugada1 == secuenciaDeDerrota[i-1] && jugada2 == secuenciaDeDerrota[i]) {
+                j1Lose = true;
+                break;
+            }
+        }
+
+        if (jugada1 == jugada2) {pts[2]++; System.out.print("\nEmpate!\n");}
+        if (j1Lose)             {pts[1]++; System.out.print("\nGana Player2\n");}
+        else                    {pts[0]++; System.out.print("\nGana Player1\n");}
+        return pts;
     }
 
     static void printPoints (int[] stats) {
         int p1points = stats[0];
         int p2points = stats[1];
         int empates = stats[2];
-        System.out.println("Jugador1 " + p1points + "ptos");
-        System.out.println("Jugador2 " + p2points + "ptos");
-        System.out.println("Han empatado " + empates + " veces");
+        System.out.println("\nJugador1: " + p1points + " ptos");
+        System.out.println("Jugador2: "   + p2points + " ptos");
+        System.out.println("Han empatado: " + empates + " veces\n");
     }
 
-    static int[] resetPoints (int[] stats) {
-        return new int[]{0, 0, 0};
+    static char inputPlayer (int playerNum) {
+        Scanner sc = new Scanner(System.in);
+        System.out.printf("Jugada de P%d > ", playerNum);
+
+        char jugada = sc.nextLine().charAt(0);
+        String jugadaString = String.valueOf(jugada);
+        if (!"pat".contains(jugadaString)) {
+            System.out.println("\nJugada incorrecta\n");
+            jugada = 'o';
+        }
+
+        sc.close();
+        return jugada;
+    }
+    static char inputPC () {
+        Random rn = new Random();
+        char jugada = ' ';
+        int rng = rn.nextInt(3);
+        switch (rng) {
+            case 0 : jugada = 'p'; break;
+            case 1 : jugada = 'a'; break;
+            case 2 : jugada = 't'; break;
+        }
+        return jugada;
     }
 }
