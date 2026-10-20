@@ -1,0 +1,9 @@
+A2. Tipo de procesador según arquitectura.
+
+Mi procesador es CISC (Complex Instruction Set Computer), teniendo este gran cantidad de instrucciones complejas que otorgan mayor compacidad a los programas y mayores facilidades a los desarrolladores y compiladores, a diferencia de las pocas y simples instrucciones RISC que tienen otras ventajas distintas. También se distingue en dichas instrucciones un tamaño variable, lo que optimiza el almacenamiento en memoria de las mismas.
+
+En términos de Hardware (o arquitectura interna), es muy complejo y costoso el procesador internamente, ya que la filosofía CISC ignora los costes energéticos y tecnológicos para otorgar el mayor rendimiento posible.
+
+Evidentemente, al ser un procesador para Laptop de Intel, tiene una arquitectura x86-64, la cual sostiene la filosofía CISC externamente, pero en su interior divide las instrucciones complejas en varias simples y fáciles de procesar, lo cual es una característica RISC. Dicho esto podemos afirmar que el x86-64 es CISC externo con factores RISC internos.
+
+A lo largo de la historia de la competencia de procesadores, se ha sostenido el juego de instrucciones x86, ya que este sostiene compatibilidad con décadas de desarrollo de Software en 32 bits. Abandonar este formato y optar por algo parecido a ARM64 (que no tiene compatibilidad nativa con Software antiguo) sería abandonar también un legado fuerte.
