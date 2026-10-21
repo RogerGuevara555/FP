@@ -5,9 +5,9 @@ public class piedraPapelTijeras {
 
 
     public static void main (String[] args) {
-        //player1_vs_player2();
-        //player1_vs_PC(stats);
-        PC_vs_PC();
+        player1_vs_player2();
+        //player1_vs_PC();
+        //PC_vs_PC();
     }
 
 
@@ -18,17 +18,17 @@ public class piedraPapelTijeras {
         while (true) {
 
             char jugada1 = inputPlayer(1);
-            if (jugada1 == 'o') continue;
             if (jugada1 == 'q') break;
+            if (jugada1 == 'o') continue;
 
             char jugada2 = inputPlayer(2);
-            if (jugada2 == 'o') continue;
             if (jugada2 == 'q') break;
+            if (jugada1 == 'o') continue;
 
             pointsArray = comprobarGanador(jugada1, jugada2, pointsArray);
             printPoints(pointsArray);
-
-            }
+        }
+        System.out.println("\nFin del juego");
         printPoints(pointsArray);
     }
 
@@ -40,15 +40,15 @@ public class piedraPapelTijeras {
         while (true) {
 
             char jugada1 = inputPlayer(1);
-            if (jugada1 == 'o') continue;
             if (jugada1 == 'q') break;
+            if (jugada1 == 'o') continue;
 
             char jugada2 = inputPC();
 
             pointsArray = comprobarGanador(jugada1, jugada2, pointsArray);
             printPoints(pointsArray);
-
         }
+        System.out.println("\nFin del juego");
         printPoints(pointsArray);
     }
 
@@ -64,6 +64,7 @@ public class piedraPapelTijeras {
             pointsArray = comprobarGanador(jugada1, jugada2, pointsArray);
             i++;
         }
+        System.out.println("\nFin del juego");
         printPoints(pointsArray);
     }
 
@@ -81,7 +82,7 @@ public class piedraPapelTijeras {
         }
 
         if (jugada1 == jugada2) {pts[2]++; System.out.print("\nEmpate!\n");}
-        if (j1Lose)             {pts[1]++; System.out.print("\nGana Player2\n");}
+        else if (j1Lose)        {pts[1]++; System.out.print("\nGana Player2\n");}
         else                    {pts[0]++; System.out.print("\nGana Player1\n");}
         return pts;
     }
@@ -96,17 +97,18 @@ public class piedraPapelTijeras {
     }
 
     static char inputPlayer (int playerNum) {
-        Scanner sc = new Scanner(System.in);
         System.out.printf("Jugada de P%d > ", playerNum);
+        Scanner sc = new Scanner(System.in);
+        char jugada;
 
-        char jugada = sc.nextLine().charAt(0);
-        String jugadaString = String.valueOf(jugada);
-        if (!"pat".contains(jugadaString)) {
+        String jugadaString = sc.nextLine();
+        if (!"patq".contains(jugadaString)) {
             System.out.println("\nJugada incorrecta\n");
-            jugada = 'o';
+            jugada = 'o'; //other
+        } else {
+            jugada = jugadaString.charAt(0);
         }
 
-        sc.close();
         return jugada;
     }
     static char inputPC () {
