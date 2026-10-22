@@ -1,0 +1,37 @@
+n. Código fuente    	   |  Léxico  |Sintáctico| Semántico |
+
+
+1. alf alfa1;		   | Correcto | Correcto | Correcto  |
+
+2. int ent1;		   | Correcto | Correcto | Correcto  |
+
+3. int ent2;		   | Correcto | Correcto | Correcto  |
+
+4. int ent3		   | Correcto |Incorrecto| Correcto  |
+
+5. ent ent4;		   |Incorrecto| Correcto | Correcto  |  //el token ent no existe
+
+6. ent1 = 3;		   | Correcto | Correcto | Correcto  |
+
+7. ent2 = 2;		   | Correcto | Correcto | Correcto  |
+
+8. ent3 = 5;		   | Correcto | Correcto |Incorrecto |  //no se ha declarado bien el ent3 
+
+9. ent3 = ent1 + alfa1;	   | Correcto | Correcto |Incorrecto |  //lo mismo y no se pueden sumar alf con int
+
+10. ent4=ent1+ent2+ent3;   | Correcto | Correcto | Correcto  |
+
+11. ent5 = ent1 + ent2;	   | Correcto | Correcto |Incorrecto |  //no se ha declarado ent5
+
+12. alfa1 = 5;		   | Correcto | Correcto |Incorrecto |  //noo se puede asociar un int a un alf
+
+13. impr(alfa1);	   | Correcto | Correcto | Correcto  |
+
+14. impr(ent4);		   | Correcto | Correcto |Incorrecto |  // no se ha declarado correctamente ent4
+
+15. alfa1 <= ent3;  	   | Correcto | Correcto | Correcto  |
+
+16. impr(alfa1);	   | Correcto | Correcto | Correcto  |
+
+17. impr(tierra);	   | Correcto | Correcto | Correcto  |  // no se ha declarado la variable tierra
+
