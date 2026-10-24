@@ -1,0 +1,27 @@
+A3. Ciclos de reloj
+
+Frecuencia base del procesador: 3,00 GHz
+
+3,00GHz = 3.000.000.000 Hz
+Tiempo: 1 ms = 0,001 s
+Ciclos en 1 ms: 3.000.000.000 * 0,001 = 0,333 ns
+Duración de un ciclo: 1 / 3.000.000.000 = 0,000000000333 s = 0,333 ns
+
+El procesador produce 3.000.000 ciclos en 1 ms y cada ciclo dura 0,333 ns.
+
+
+
+A4. Ancho de banda teórico de la memoria RAM
+
+La frecuencia DRAM es 1597,1 MHz (≈ 1600 MHz)
+DDR transfiere 2 veces por ciclo: 1597,1 × 2 = 3194,2 MT/s (≈ 3200 MT/s)
+Canales: 1 canal de 64 bits = 8 bytes
+Ancho de banda en GB/s:
+
+3194,2 × 8 bytes × 1 canal ÷ 1000 = 25,5536 GB/s.
+
+   Ancho de banda en GiB/s:
+
+25,5536 ÷ 1,073741824 = 23,80 GiB/s.
+
+Bus de Von Neumann: medimos el bus de datos porque calculamos la cantidad de información que la memoria transporta por segundo.
