@@ -10,7 +10,7 @@
       <sexo>Masculino</sexo>
       <nacionalidad>Cubana</nacionalidad>
       <!-- Estándar ISO 3166-1 alfa-2 -->
-      <codigoPais>ES</codigoPais>
+      <codigoPais>ES</codigoPais> 
       <domicilio>
         <numero>6</numero>
         <calle>Jarama</calle>
