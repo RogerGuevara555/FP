@@ -27,7 +27,7 @@ public class Main {
 
             System.out.printf("Son las %d:%d", hor, min);
         } catch (InputMismatchException e) {
-            e.printStackTrace();
+            System.out.println("Debes introducir números");
         }
     }
 }
