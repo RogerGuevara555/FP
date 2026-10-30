@@ -1,6 +1,9 @@
 from termcolor import colored, cprint
 import subprocess
 
+corazon = colored("<3", "light_red", attrs=["italic"])
+Dios = colored("Dios", "yellow")
+
 def main():
     saludar()
     explicacion()
@@ -19,13 +22,14 @@ def main():
             cebra()
         elif seccion=="5":
             recuerdo()
+        elif seccion=="6":
+            versiculo()
         elif seccion=="q":
             break
 
 
 def saludar():
     amor = colored("amooor", "red")
-    corazon = colored("<3", "red", attrs=["italic"])
     saludo = f"""
     Hola {amor} :).
     Espero que disfrutes este regalito 
@@ -80,6 +84,7 @@ def menu():
      {colored("3 -", "blue")} Prosa {Rogeriana}
      {colored("4 -", "blue")} {c}e{b}r{a}
      {colored("5 -", "blue")} {signo1}Te acuerdas{signo2}
+     {colored("6 -", "blue")} Versículo 📖
      {colored("q -", "blue")} Salir
     """
 
@@ -91,7 +96,6 @@ def menu():
 def chiste_malo():
     afu = colored("Afuuuuuuuuuu", "light_blue")
     cede = colored("Sede de Desarrollo y Producción", "blue")
-    Dios = colored("Dios", "yellow")
     inversionista = colored("Inversionista", "green")
     paola = colored("Paola", "yellow")
     signo1 = colored("(", "blue")
@@ -104,26 +108,29 @@ def chiste_malo():
     Roger: *Le encanta y se obseciona*
     
     Roger: 
-        Tú mi tuti eres la {cede}
+        Tú, mi tuti, eres la
+        {cede}
         de mis futuros 4 hijos, {Dios} es el
         CEO y yo soy el {inversionista} XD 
     Amelia dos semanas después: 
         {colored("FRESCO", "red")}
         {colored("ATREVIDO", "red")}
         {colored("Y FALTO DEL RESPETO", "red")}
+        XDXDXDXDXD
 
     Amelia publica un estado de {paola}.
     Roger en corto: Por cosas como esa es
     que la gente piensa que eres su mamá
+    🤣🤣🤣🤣🤣🤣
     
     {signo1}Acéptalo, si te pones vestido, 
     pintalavios, bolso y llevas a 
     {paola} a nosedonde, te camuflas 
-    como su madre.{signo2}
+    como su madre 😂{signo2}
     
 
-    {signo1}Espero que Dios te de todas las mañanas paciencias
-    nuevas para que sigas soportando mis chistes{signo2}
+    Espero que {Dios} te de todas las mañanas paciencias
+    nuevas para que sigas soportando mis chistes 😄😚
     """
 
     subprocess.run(["cmd", "/c", "cls"])
@@ -132,7 +139,6 @@ def chiste_malo():
     
 
 def mono_teamo():
-    corazon = colored("<3", "red", attrs=["italic"])
     for _ in range(1000): print(f"Te amo mi pomecita {corazon}", end=" - ")
     print()
     pulsar_enter()
@@ -143,14 +149,14 @@ def prosa():
     cosmos = colored("Cosmos", "cyan", attrs=["italic"])
     tus_palabras = colored("tus palabras", "green", attrs=["italic"])
     dialogo = colored("Diálogo", "blue", attrs=["italic"])
-    Dios = colored("Dios", "yellow", attrs=["italic"])
+
     pr = f"""
-    El día que tapen el cielo nocturno, tú 
+    El día que me tapen el cielo nocturno, tú 
     seguirás brillando como {luna} a mis ojos. 
     
-    El día que me den escafandra, ya yo tendré
+    El día que me pongan escafandra, ya yo tendré
     en ti un {cosmos} que explorar, con hermosos
-    brillos de nebulosa como son tus bellos ojos.
+    brillos de nebulosa como son tus ojos bellos.
     
     El día que me den un catalejos, me pasaré
     una noche entera estudiando las constelaciones
@@ -181,41 +187,41 @@ def prosa():
 
 def cebra():
     cebra_texto = """
-    ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠿⣿⣿⣿⣿⣿⡟⣿⣿⣿⣿⣿⣿⣿⣿
-    ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠉⣀⡀⢸⣿⣿⠟⠋⠀⢻⣿⣿⣿⣿⣿⣿⣿
-    ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣛⣛⠋⠉⠉⠁⢠⡾⢻⡇⠀⠉⣀⣤⣶⠀⢸⣿⣿⣿⣿⣿⣿⣿
-    ⣿⣿⣿⣿⣿⣿⡟⠛⠉⠉⠉⠉⠁⠀⠀⣿⠁⠘⣿⠀⠀⣿⣿⠃⠀⣾⣿⣿⣿⣿⣿⣿⣿
-    ⣿⣿⣿⡿⠿⠿⠿⠛⠓⠒⠀⢀⣤⣦⠀⢿⡀⣸⠏⢀⠀⠛⠋⢀⣼⣿⣿⣿⣿⣿⣿⣿⣿
-    ⣿⣿⣿⣿⠿⠷⠶⠂⠀⣠⣾⣿⡟⢹⣷⣬⣿⣿⣶⡙⢷⣤⡀⠙⠿⣿⣿⣿⣿⣿⣿⣿⣿
-    ⣿⣿⣶⣤⠤⠀⠀⣠⣾⠏⣿⣿⠁⢈⣿⣇⣀⣀⣹⣧⠀⠹⣿⣷⡄⠀⣿⣿⣿⣿⣿⣿⣿
-    ⣿⠛⠉⠀⠀⣠⣾⣿⠀⢠⣿⣿⠀⢸⣿⡿⣅⡈⠉⢻⣆⡀⠙⢟⠀⠸⣿⣿⣿⣿⣿⣿⣿
-    ⣿⣿⠏⢀⣴⡟⣿⣿⠀⠸⣿⣿⡄⢸⣿⡇⠉⠛⠛⠛⣙⣿⣶⣌⣣⡀⠙⢿⣿⣿⣿⣿⣿
-    ⣿⠃⢀⣾⡏⠀⣿⣿⠀⠀⣿⡇⢷⡀⣿⡇⠀⣾⣿⠿⠟⠋⠉⠉⣛⣿⣄⠈⠻⣿⣿⣿⣿
-    ⣟⢠⣿⣿⣇⠀⢸⣿⡇⠀⢻⣧⠘⢷⣿⡇⠀⣿⡇⠀⢠⣶⣿⠿⢛⡿⢿⣧⡀⠘⢿⣿⣿
-    ⣿⣿⠋⣿⣿⡀⠀⣿⣷⠀⠘⣿⣆⠈⢿⣧⣀⣿⠃⢀⣿⠟⠀⣠⣿⣿⡀⠀⠀⠀⠈⠻⣿
-    ⣿⣧⠀⢹⣿⣧⠀⠸⣿⣇⠀⠹⣿⣆⠀⠉⠉⠉⢀⠈⠉⠀⣴⣿⣿⡿⠁⠀⠀⠀⠀⠀⢹
-    ⣿⣿⡄⠀⢿⣿⣧⠀⠙⣿⣧⡀⠈⠻⡆⠀⢿⣿⣿⣿⣶⣤⡀⠉⠁⠀⠀⠉⠻⡀⠀⠀⣾
-    ⣿⣿⣷⡀⠈⣿⣿⣧⡀⠈⠻⣿⣶⣤⣀⡀⠘⣿⣿⣿⣿⣿⣿⣷⡄⠀⠀⠀⠀⠀⠀⣼⣿
-    ⣿⣿⣿⣧⠀⠸⣿⣿⣿⣄⠀⠀⠛⠛⢿⣧⠀⢸⣿⣿⣿⣿⣿⣿⣿⣄⠀⠀⠀⣠⣿⣿⣿
-    ⣿⣿⣿⣿⣷⡄⠘⢿⣿⣿⣿⣶⣶⣤⠈⣿⡄⠈⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-    ⣿⣿⣿⣿⣿⣿⣷⣬⡛⣿⣿⣿⣿⣿⣧⢸⣧⠀⢹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-    ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣾⣿⣴⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
+    ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+    ⣏⠑⢢⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠉⠣⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+    ⢱⠀⠀⠈⢆⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⢳⠀⠙⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+    ⠈⡆⠀⠀⠈⣇⣀⣀⢠⠋⠑⣦⠛⠀⣿⠀⡇⠀⠘⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+    ⠀⢣⠀⠀⠀⠈⣇⠀⢸⡇⠀⠸⠀⠀⡟⡄⢣⠀⠀⡧⠤⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+    ⠀⠀⠣⡀⠀⠀⠘⡆⠀⠀⠀⠀⣀⡤⢷⣧⢸⠀⠀⠷⡄⢸⠀⣀⡀⠀⠀⠀⠀⠀⠀⠀⠀
+    ⠀⠀⠀⡏⠀⠀⠀⠈⣆⠴⠚⠉⠁⠀⠈⠋⠉⠀⠀⠀⡌⢯⣉⠀⠙⢦⠀⠀⠀⠀⠀⠀⠀
+    ⠀⠀⣸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⡀⠀⣼⡇⠀⠠⠧⣄⠀⠀⠀⠀
+    ⠀⠀⡇⠀⠀⣼⠃⣀⠀⠀⠀⣺⠀⠀⠀⠀⠀⠀⠀⠀⠀⢹⡎⠀⠀⢃⣄⠀⠀⡇⠀⠀⠀
+    ⠀⠀⣇⠀⡰⡋⠀⡛⠀⠀⣸⠇⢀⣶⣶⠀⠀⢀⣀⠀⠀⠀⢇⠀⢰⡟⢱⢀⣔⣁⠀⠀⠀
+    ⠀⠀⣇⢀⡾⠀⢰⠁⠀⢰⢟⠀⢸⢿⡿⠀⠀⠀⠈⠓⣤⠀⢸⡾⠃⠀⣰⣿⠀⠀⢹⠀⠀
+    ⠀⠀⣇⣸⠃⠀⡎⠀⢀⡿⠃⠀⠈⠁⠀⠀⠀⠙⢢⢀⠀⠹⢾⠀⣀⣛⠏⠘⡄⢖⠃⠀⠀
+    ⠀⠀⣸⠘⠀⠀⠃⠀⢰⠃⠀⠀⠀⠀⠀⠈⢻⣦⡀⠈⠑⣤⡜⡐⡒⠁⠀⠀⣳⠀⢳⠀⠀
+    ⠀⡼⠓⠒⠒⠒⠒⢦⡀⠀⠀⠀⠀⠀⠀⠀⢀⣙⡦⠴⢚⣝⠇⠁⠀⠀⢀⣔⡇⢼⠀⠀⠀
+    ⣞⢰⣶⠀⠀⣤⠀⠀⠙⢆⢀⡠⠴⠒⠊⠉⠉⠀⠀⠚⠋⠀⠀⠀⢀⣠⡞⠋⢣⢸⠀⠀⠀
+    ⢇⠸⠿⠀⢸⣿⠀⠀⣠⣟⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣤⣲⠟⠁⠀⠀⢱⡇⠀⠀
+    ⠀⠳⢤⣀⣀⣀⡠⠞⠙⡆⠀⠀⠀⠀⠀⢀⣀⣀⢤⣔⡶⠟⠃⠁⠀⠀⠀⠀⢀⣿⠀⠀⠀
+    ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢘⠀⠀⠀⠀⠀⠉⠉⠉⠉⠀⠀⠀⠀⠀⠀⠀⢀⠠⢮⠏⡇⠀
+    ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⣤⡞⣫⠕⠁⠀⣿⡀
+    ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠛⠛⠋⠛⠉⠁⠀⠀⣠⣿⣵
+    ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠃⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠶⠶⠭⠟⠋
     """
     
     subprocess.run(["cmd", "/c", "cls"])
     print(cebra_texto)
-    cprint("\tAquí podemos apreciar una espléndida cebra ASCII", "blue")
-    cprint("\tViste que bonita? :) Pero no tanto como tú jsjsjsj\n", "blue")
+    cprint("\tAquí podemos apreciar una\n\tespléndida cebra ASCII", "blue")
+    cprint("\tViste que bonita? :) Pero\n\tno tanto como tú jsjsjsj\n", "blue")
     pulsar_enter()
     
-
 
 def recuerdo():
     xd = colored("XD", "green")
     prueba_dura = colored("prueba muy dura", "red", attrs=["dark"])
     salidas_contigo = colored("esas salidas contigo", "magenta")
     te_amo_mucho = colored("Te amo mucho mi cosita linda", "light_red")
-    corazon = colored("<3", "light_red", attrs=["italic"])
     
     rec = f"""
     ¿Recuerdas cuando, en mi cumpleaños,
@@ -229,19 +235,56 @@ def recuerdo():
     {prueba_dura} (tú sabes cual), incluso a 
     veces despertaba pensando en que ojalá 
     la realidad reinducida por la lucidez solo 
-    fuera solo parte de otro sueño muy pesado.
+    fuera parte de otro sueño muy pesado.
     
     Pero fueron {salidas_contigo} las que 
     pintan de color en mi mente aquella temporada.
     
     {te_amo_mucho}. Deseo que podamos 
-    pintar nuevos recuerdos dados de la mano juntitos {corazon}
+    pintar nuevos recuerdos dados de la mano juntitos
+    {corazon}
     """
     
     subprocess.run(["cmd", "/c", "cls"])
     print(rec)
     pulsar_enter()
 
+
+def versiculo():
+    num1 = colored("15", "blue")
+    num2 = colored("16", "blue")
+    num3 = colored("14", "blue")
+    comilla = colored('"', "green")
+    
+    verso = f"""
+    Cantares 1 :
+    
+    {num1} {comilla}He aquí tú eres hermosa, amiga
+    mía;
+    He aquí eres bella; tus ojos son como
+    palomas.{comilla} Yo digo
+    
+    {num2} {comilla}He aquí que tú eres hermoso, amado
+    mío, y dulce;
+    Nuestro lecho es de flores.{comilla} Tú dices
+    
+    Cantares 2 :
+    
+    {num3} {comilla}Paloma mía que estás en los agujeros
+    de la peña, en lo escondido de escarpados
+    pajares.
+    Muéstrame tu rostro, hazme oir tu voz;
+    Porque dulce es la voz tuya, y hermoso tu 
+    aspecto.{comilla}
+    
+    Te amo cusú, oro por que {Dios} no 
+    deje de cuidarte {corazon}
+    """
+    
+    subprocess.run(["cmd", "/c", "cls"])
+    print(verso)
+    pulsar_enter()
+    
 
 def pulsar_enter():
     print(colored("    (Pulsa ENTER)", "cyan"), end=" ")
