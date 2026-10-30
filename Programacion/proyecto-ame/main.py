@@ -4,6 +4,7 @@ import subprocess
 def main():
     saludar()
     explicacion()
+    
     while True:
         menu()
         seccion = input("    >")
@@ -34,7 +35,8 @@ def saludar():
 
     AVISO!!! -> {colored("Este programa contiene chistes malos, ", "red", "on_white")}
                 {colored("'poemas' de amor, recuerdos bonitos y ", "red", "on_white")}
-                {colored("algún que otro secreto                ", "red", "on_white")}
+                {colored("algún que otro giño a nuestras        ", "red", "on_white")}
+                {colored("conversaciones.                       ", "red", "on_white")}
 
     """
 
@@ -72,12 +74,13 @@ def menu():
     a = colored("a","dark_grey", attrs=["bold"])
     Rogeriana = colored("Rogeriana", "light_yellow")
     menu_texto = f"""
-    Diario.   --poner secreto aquí--
+    Diario para Amelia.
      {colored("1 -", "blue")} Chiste malo de los míos
      {colored("2 -", "blue")} Un solo "{te_amo}"
      {colored("3 -", "blue")} Prosa {Rogeriana}
      {colored("4 -", "blue")} {c}e{b}r{a}
      {colored("5 -", "blue")} {signo1}Te acuerdas{signo2}
+     {colored("q -", "blue")} Salir
     """
 
     subprocess.run(["cmd", "/c", "cls"])
@@ -91,30 +94,36 @@ def chiste_malo():
     Dios = colored("Dios", "yellow")
     inversionista = colored("Inversionista", "green")
     paola = colored("Paola", "yellow")
+    signo1 = colored("(", "blue")
+    signo2 = colored(")", "blue")
+    
     chiste = f"""
-    ¿Cuál es la honomatopella equivalente a cuando tú soplas?
+    ¿Cuál es la honomatopella equivalente a 
+    cuando tú soplas?
     Amelia: {afu}
     Roger: *Le encanta y se obseciona*
     
     Roger: 
         Tú mi tuti eres la {cede}
-        de mis futuros 4 hijos, {Dios} es el CEO y yo soy el 
-        {inversionista} XD 
+        de mis futuros 4 hijos, {Dios} es el
+        CEO y yo soy el {inversionista} XD 
     Amelia dos semanas después: 
         {colored("FRESCO", "red")}
         {colored("ATREVIDO", "red")}
         {colored("Y FALTO DEL RESPETO", "red")}
 
     Amelia publica un estado de {paola}.
-    Roger en corto: Por cosas como esa es que la gente 
-    piensa que eres su mamá 
-    (Acéptalo, si te pones vestido, pintalavios, 
-    bolso y llevas a {paola} a nosedonde, te camuflas 
-    como su madre.)
+    Roger en corto: Por cosas como esa es
+    que la gente piensa que eres su mamá
+    
+    {signo1}Acéptalo, si te pones vestido, 
+    pintalavios, bolso y llevas a 
+    {paola} a nosedonde, te camuflas 
+    como su madre.{signo2}
     
 
-    (espero que Dios te de todas las mañanas paciencias
-    nuevas para que sigas soportando mis chistes)
+    {signo1}Espero que Dios te de todas las mañanas paciencias
+    nuevas para que sigas soportando mis chistes{signo2}
     """
 
     subprocess.run(["cmd", "/c", "cls"])
@@ -123,10 +132,52 @@ def chiste_malo():
     
 
 def mono_teamo():
-    for _ in range(1000): print("Te amo", end=" - ")
+    corazon = colored("<3", "red", attrs=["italic"])
+    for _ in range(1000): print(f"Te amo mi pomecita {corazon}", end=" - ")
     print()
     pulsar_enter()
     
+
+def prosa():
+    luna = colored("Luna", "magenta", attrs=["italic"])
+    cosmos = colored("Cosmos", "cyan", attrs=["italic"])
+    tus_palabras = colored("tus palabras", "green", attrs=["italic"])
+    dialogo = colored("Diálogo", "blue", attrs=["italic"])
+    Dios = colored("Dios", "yellow", attrs=["italic"])
+    pr = f"""
+    El día que tapen el cielo nocturno, tú 
+    seguirás brillando como {luna} a mis ojos. 
+    
+    El día que me den escafandra, ya yo tendré
+    en ti un {cosmos} que explorar, con hermosos
+    brillos de nebulosa como son tus bellos ojos.
+    
+    El día que me den un catalejos, me pasaré
+    una noche entera estudiando las constelaciones
+    y patrones estelares que describen {tus_palabras}
+    en cada charla de esas interminables.
+    
+    El día que te tenga al frente, sentiré que
+    {Dios} le da un nuevo inicio a mi vida, y no 
+    querré separarme de ti nunca más.
+    
+    Te amo, mi bella {luna}, mi profundo {cosmos},
+    mi interminable {dialogo}, mi regalo de {Dios}.
+    
+          {colored("  __   __  ", "red")}
+          {colored(" /  \_/  \ ", "red")}
+          {colored("|         |", "red")}
+          {colored(" \       / ", "red")}
+          {colored("   \   /   ", "red")}
+          {colored("     V     ", "red")}
+          
+                    -Con amor, Roger.
+    """
+    
+    subprocess.run(["cmd", "/c", "cls"])
+    print(pr)
+    pulsar_enter()
+
 
 def cebra():
     cebra_texto = """
@@ -166,7 +217,7 @@ def recuerdo():
     te_amo_mucho = colored("Te amo mucho mi cosita linda", "light_red")
     corazon = colored("<3", "light_red", attrs=["italic"])
     
-    print(f"""
+    rec = f"""
     ¿Recuerdas cuando, en mi cumpleaños,
     salimos a caminar hasta la secundaria?
     
@@ -185,9 +236,10 @@ def recuerdo():
     
     {te_amo_mucho}. Deseo que podamos 
     pintar nuevos recuerdos dados de la mano juntitos {corazon}
-    """)
+    """
     
     subprocess.run(["cmd", "/c", "cls"])
+    print(rec)
     pulsar_enter()
 
 
@@ -195,4 +247,7 @@ def pulsar_enter():
     print(colored("    (Pulsa ENTER)", "cyan"), end=" ")
     _ = input()
 
-main()
+
+
+if __name__ == "__main__":
+    main()
