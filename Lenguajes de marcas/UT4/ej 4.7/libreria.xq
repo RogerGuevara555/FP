@@ -1,4 +1,15 @@
-for $a in doc("libreria.xml")//book
-let $cat := $a/@category/data()
-let $title := $a/title/data()
-return concat($cat, ": ", $title)
+let $doc := doc("libreria.xml")
+return 
+<table>
+  <tr>
+    <th>Titulo</th> <th>Precio</th>
+  </tr>
+  {
+    for $a in $doc//book
+    return 
+    <tr>
+      <th>{$a/title/data()}</th>
+      <th>{$a/price/data()}</th>
+    </tr>
+  }
+</table>
