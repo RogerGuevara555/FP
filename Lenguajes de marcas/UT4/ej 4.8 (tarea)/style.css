@@ -1,0 +1,91 @@
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+  background-color: #eee;
+  margin: 0;
+  padding: 30px;
+}
+
+.curriculum {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 35px;
+  background-color: white;
+  border: 1px solid #ccc;
+}
+
+h1 {
+  color: #174a70;
+  margin-top: 0;
+}
+
+h2 {
+  color: #174a70;
+  font-size: 22px;
+  margin-top: 25px;
+}
+
+h3 {
+  font-size: 17px;
+  margin: 0 0 8px;
+}
+
+a {
+  color: #175d91;
+}
+
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+caption {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: #e8eff5;
+}
+
+td p {
+  margin: 0 0 8px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #ccc;
+  margin: 25px 0;
+}
+
+.nota {
+  font-size: 14px;
+  background-color: #fff8df;
+  padding: 12px;
+}

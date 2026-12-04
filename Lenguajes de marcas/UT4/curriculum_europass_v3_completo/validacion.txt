@@ -1,0 +1,4 @@
+Comprobación: 2026-11-16
+Motor: lxml 6.1.1 / libxml2 2.14.6
+Modo: sin acceso a red
+VALIDO: curriculum_europass_v3.xml cumple Europass XML V3.0 final. Errores: 0.

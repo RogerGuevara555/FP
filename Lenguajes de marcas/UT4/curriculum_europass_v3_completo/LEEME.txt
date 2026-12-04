@@ -1,0 +1,38 @@
+CURRICULUM DE EJEMPLO — EUROPASS XML V3.0 FINAL
+
+Todos los datos personales, empresas y centros del ejemplo son ficticios.
+El contenido está en español y las etiquetas conservan los nombres del XSD.
+
+ARCHIVOS
+- curriculum_europass_v3.xml: ejemplo de currículum.
+- xsd/: esquema V3.0 final y sus dependencias.
+- validar.py: comprobación reproducible con Python y lxml.
+- validacion.txt: resultado de la comprobación efectuada.
+
+VALIDACION
+Descomprime el ZIP conservando la carpeta xsd junto al XML.
+En un editor con validación XSD, abre el XML y utiliza su schemaLocation.
+También puedes ejecutar, con lxml instalado:
+    python validar.py
+La validación es local y no necesita acceso a Internet.
+
+VERSION Y PROCEDENCIA
+Se ha utilizado V3.0 final, no V3.0-rc7 ni V3.4.0.
+Ficha de la versión solicitada:
+https://interoperable-europe.ec.europa.eu/collection/employment-and-working-conditions/solution/europass-xml-schema-v30/release-0
+
+Los 10 XSD principales y auxiliares proceden del repositorio de Europass:
+https://github.com/europass/ewa-cedefop/tree/master/services/core/src/main/resources/schema/v3.0
+
+Los dos vocabularios externos restantes son copias archivadas de las
+direcciones oficiales originales, no sustitutos simplificados:
+https://web.archive.org/web/20130702070513id_/http://europass.cedefop.europa.eu/xml/resources/NACE_COM.xsd
+https://web.archive.org/web/20130630010542id_/http://europass.cedefop.europa.eu/xml/resources/ISCED97.xsd
+
+En los XSD descargados únicamente se han cambiado las rutas remotas de
+schemaLocation por rutas locales. No se han relajado ni modificado reglas,
+tipos o enumeraciones. Se conservan los avisos de licencia originales.
+El XML referencia xsd/EuropassSchema_V3.0.xsd para validar sin conexión.
+
+Este ejemplo está destinado al esquema histórico enlazado. Su validez XSD
+no implica compatibilidad de importación con el editor actual de Europass.

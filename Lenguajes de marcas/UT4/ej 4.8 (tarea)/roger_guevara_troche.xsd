@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+    
+    <xs:element name="curriculums">
+      <xs:complexType>
+        <xs:sequence minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="cvEuropass" type="complexTcv"/>
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+    
+    
+    <xs:complexType name="complexTcv">
+      <xs:sequence>
+        <xs:element ref="datos_personales"/>
+        <xs:element ref="descripcion"/>
+        <xs:element ref="experiencia_laboral"/>
+        <xs:element ref="tecnologias"/>
+        <xs:element ref="formacion"/>
+        <xs:element ref="idiomas"/>
+      </xs:sequence>
+      <xs:attribute name="id" type="xs:ID" use="required"/>
+    </xs:complexType>
+    
+    
+    <xs:element name="datos_personales">
+      <xs:complexType>
+        <xs:sequence>
+          <xs:element name="nombre" type="xs:string"/>
+          <xs:element name="apellidos" type="xs:string"/>
+          <xs:element name="sexo" type="Tsexo"/>
+          <xs:element name="nacionalidad" type="xs:string"/>
+          <xs:element name="codigoPais" type="xs:string"/>
+          <xs:element ref="domicilio"/>
+          <xs:element ref="contacto"/>
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+    
+    <xs:simpleType name="Tsexo">
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="Masculino"/>
+        <xs:enumeration value="Femenino"/>
+      </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:element name="domicilio">
+      <xs:complexType>
+        <xs:sequence>
+          <xs:element name="numero" type="xs:integer"/>
+          <xs:element name="calle" type="xs:string"/>
+          <xs:element name="codigoPostal" type="Tpostal"/>
+          <xs:element name="ciudad" type="xs:string"/>
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+    
+    <xs:simpleType name="Tpostal">
+      <xs:restriction base="xs:string">
+         <xs:pattern value="[0-9]{5}"/>
+       </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:element name="contacto">
+      <xs:complexType>
+        <xs:sequence>
+          <xs:element name="correo" type="xs:string"/>
+          <xs:element name="telefono" type="xs:string"/>
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+    
+    
+    <xs:element name="descripcion" type="xs:string"/>
+    
+    
+    <xs:element name="experiencia_laboral">
+      <xs:complexType>
+        <xs:sequence minOccurs="0" maxOccurs="unbounded">
+          <xs:element ref="experiencia"/>
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+    
+    <xs:element name="experiencia">
+      <xs:complexType>
+        <xs:sequence>
+          <xs:element name="puesto" type="xs:string"/>
+          <xs:element name="empresa" type="xs:string"/>
+        </xs:sequence>
+        <xs:attribute name="inicio" type="xs:string" use="required"/>
+        <xs:attribute name="fin" type="xs:string" use="optional"/>
+        <xs:attribute name="actual" type="xs:boolean" use="optional"/>
+      </xs:complexType>
+    </xs:element>
+    
+    
+    <xs:element name="tecnologias">
+      <xs:complexType>
+        <xs:sequence minOccurs="0" maxOccurs="unbounded">
+          <xs:element ref="tecnologia"/>
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+    
+    <xs:element name="tecnologia">
+      <xs:complexType mixed="true">
+        <xs:attribute name="nivel" type="Tnivel" use="required"/>
+      </xs:complexType>
+    </xs:element>
+    
+    <xs:simpleType name="Tnivel">
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="basico"/>
+        <xs:enumeration value="intermedio"/>
+        <xs:enumeration value="avanzado"/>
+      </xs:restriction>
+    </xs:simpleType>
+    
+    
+    <xs:element name="formacion">
+      <xs:complexType>
+        <xs:sequence minOccurs="0" maxOccurs="unbounded">
+          <xs:element ref="curso"/>
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+    
+    <xs:element name="curso">
+      <xs:complexType>
+        <xs:sequence>
+          <xs:element name="titulacion" type="xs:string"/>
+          <xs:element name="centro" type="xs:string"/>
+          <xs:choice>
+            <xs:element name="modalidad" type="xs:string"/>
+            <xs:element name="tipoCentro" type="xs:string"/>
+          </xs:choice>
+        </xs:sequence>
+        <xs:attribute name="inicio" type="xs:string" use="required"/>
+        <xs:attribute name="fin" type="xs:string" use="optional"/>
+        <xs:attribute name="actual" type="xs:boolean" use="optional"/>
+      </xs:complexType>
+    </xs:element>
+    
+    
+    <xs:element name="idiomas">
+      <xs:complexType>
+        <xs:sequence minOccurs="1" maxOccurs="unbounded">
+          <xs:element name="codigoIdioma">
+            <xs:complexType mixed="true">
+              <xs:attribute name="nivel" type="TnivelIdioma" use="required"/>
+            </xs:complexType>
+          </xs:element>
+        </xs:sequence>
+      </xs:complexType>
+    </xs:element>
+    
+    <xs:simpleType name="TnivelIdioma">
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="A1"/>
+        <xs:enumeration value="A2"/>
+        <xs:enumeration value="B1"/>
+        <xs:enumeration value="B2"/>
+        <xs:enumeration value="C1"/>
+        <xs:enumeration value="C2"/>
+      </xs:restriction>
+    </xs:simpleType>
+  
+</xs:schema>

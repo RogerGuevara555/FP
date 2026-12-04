@@ -1,0 +1,122 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- Ejemplo didáctico. Todos los datos personales y las entidades son ficticios. -->
+<SkillsPassport xmlns="http://europass.cedefop.europa.eu/Europass"
+                xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                xsi:schemaLocation="http://europass.cedefop.europa.eu/Europass xsd/EuropassSchema_V3.0.xsd"
+                locale="es">
+    <DocumentInfo>
+      <DocumentType>ECV</DocumentType>
+      <CreationDate>2026-11-16T00:00:00Z</CreationDate>
+      <LastUpdateDate>2026-11-16T00:00:00Z</LastUpdateDate>
+      <XSDVersion>V3.0</XSDVersion>
+      <Generator>Ejemplo didáctico de currículum Europass</Generator>
+      <Comment>Datos ficticios; formato Europass XML 3.0 final.</Comment>
+    </DocumentInfo>
+    
+    <LearnerInfo>
+      <Identification>
+        <PersonName>
+          <FirstName>Ana</FirstName>
+          <Surname>García Ejemplo</Surname>
+        </PersonName>
+        <ContactInfo>
+          <Address>
+            <Contact>
+              <AddressLine>Calle de Ejemplo, 10</AddressLine>
+              <PostalCode>28001</PostalCode>
+              <Municipality>Madrid</Municipality>
+              <Country><Code>ES</Code><Label>España</Label></Country>
+            </Contact>
+          </Address>
+          <Email><Contact>ana.garcia@example.com</Contact></Email>
+          <WebsiteList>
+            <Website><Contact>https://example.com/ana</Contact></Website>
+          </WebsiteList>
+        </ContactInfo>
+      </Identification>
+      
+      <WorkExperienceList>
+        <WorkExperience>
+          <Period>
+            <From year="2024" month="--07"/>
+            <Current>true</Current>
+          </Period>
+          <Position><Label>Desarrolladora de aplicaciones</Label></Position>
+          <Activities>Desarrollo de aplicaciones Java y Python, consultas SQL,
+            mantenimiento de servicios web y documentación técnica.</Activities>
+          <Employer>
+            <Name>Soluciones Digitales de Ejemplo, S. L.</Name>
+            <ContactInfo>
+              <Address>
+                <Contact>
+                  <Municipality>Madrid</Municipality>
+                  <Country><Code>ES</Code><Label>España</Label></Country>
+                </Contact>
+              </Address>
+            </ContactInfo>
+          </Employer>
+        </WorkExperience>
+      </WorkExperienceList>
+      
+      <EducationList>
+        <Education>
+          <Period>
+            <From year="2022" month="--09"/>
+            <To year="2024" month="--06"/>
+            <Current>false</Current>
+          </Period>
+          <Title>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</Title>
+          <Activities>Programación orientada a objetos, bases de datos,
+            lenguajes de marcas y desarrollo de interfaces.</Activities>
+          <Organisation>
+            <Name>Instituto Tecnológico de Ejemplo</Name>
+            <ContactInfo>
+              <Address>
+                <Contact>
+                  <Municipality>Madrid</Municipality>
+                  <Country><Code>ES</Code><Label>España</Label></Country>
+                </Contact>
+              </Address>
+            </ContactInfo>
+          </Organisation>
+        </Education>
+      </EducationList>
+      
+      <Skills>
+        <Linguistic>
+          <MotherTongueList>
+            <MotherTongue>
+              <Description><Code>es</Code><Label>Español</Label></Description>
+            </MotherTongue>
+          </MotherTongueList>
+          <ForeignLanguageList>
+            <ForeignLanguage>
+              <Description><Code>en</Code><Label>Inglés</Label></Description>
+              <ProficiencyLevel>
+                <Listening>B2</Listening>
+                <Reading>B2</Reading>
+                <SpokenInteraction>B1</SpokenInteraction>
+                <SpokenProduction>B1</SpokenProduction>
+                <Writing>B2</Writing>
+              </ProficiencyLevel>
+            </ForeignLanguage>
+          </ForeignLanguageList>
+        </Linguistic>
+        <Communication>
+          <Description>Comunicación clara y colaboración en equipos de desarrollo.</Description>
+        </Communication>
+        <Organisational>
+          <Description>Planificación de tareas y seguimiento de incidencias.</Description>
+        </Organisational>
+        <JobRelated>
+          <Description>Análisis de requisitos, pruebas y documentación de aplicaciones.</Description>
+        </JobRelated>
+        <Computer>
+          <Description>Java, Python, SQL, XML, XSD, Git y Linux.</Description>
+        </Computer>
+        <Driving>
+          <Description><Licence>B</Licence></Description>
+        </Driving>
+      </Skills>
+    </LearnerInfo>
+</SkillsPassport>
